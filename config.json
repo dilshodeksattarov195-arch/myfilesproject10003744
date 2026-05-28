@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsrpdate",
+        "uuid": 7091136,
+        "checksum": "ynzzj8"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
